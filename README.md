@@ -31,8 +31,6 @@ I'm passionate about technology, creativity and exploring new possibilities thro
 - 🤝 Good communication, teamwork and problem-solving skills.
 - 🚀 Building projects and improving my skills along the way.
 
-I believe technology is not just about writing code, but also about creativity, collaboration and bringing ideas to life.
-
 ---
 
 <!-- ================= TECHNOLOGIES ================= -->
@@ -59,7 +57,7 @@ Some projects I've been working on:
 
 ### 🎮 IFC-RPG
 
-A game project developed as part of my programming journey.
+A simple game project developed as part of my programming journey.
 
 </td>
 <td width="50%">
@@ -97,17 +95,7 @@ Small individual projects, experiments and ideas developed to practice programmi
 
 ---
 
-<!-- ================= ACTIVITY ================= -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanaBellla&bg_color=0D0A18&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
+<!-- ================= ACTIVITY ================= -
 
 <!-- ================= FOOTER ================= -->
 
